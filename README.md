@@ -92,7 +92,7 @@ Ranks card payments by fraud risk so analysts review the most dangerous cases fi
 <br/>
 
 - Card fraud is rare (about 3.5% of payments in the data), so fraud teams cannot check every transaction.
-- Build a platform that puts the riskiest transactions in front of analysts first and helps them decide quickly.
+- The goal is a platform that puts the riskiest transactions in front of analysts first and helps them decide quickly.
 - An XGBoost model trained on real anonymised payment data scores each transaction and fills a fixed review queue with the highest-risk cases. A Claude-powered helper writes a short summary of each case, and analysts record their decisions in the app. The platform runs on AWS with secure sign-in and scales automatically under load.
 - Of the 886 transactions flagged for review, 777 (87.7%) were real fraud, compared with 24 for a basic approach.
 
@@ -115,7 +115,7 @@ A weekly watchlist of the S&P 500 stocks most likely to drop sharply, built on a
 <br/>
 
 - A risk team covering about 500 large US stocks can only review a few dozen each week.
-- Produce a weekly watchlist of the stocks most likely to drop sharply, so review time goes where it matters most.
+- The goal is a weekly watchlist of the stocks most likely to drop sharply, so review time goes where it matters most.
 - A data pipeline on AWS processes 13 GB of stock prices, global news events and company filings. It cleans the data, builds weekly features and trains a model that ranks every stock by its risk of a sharp fall.
 - Each week's watchlist caught almost twice as many real drops as random picks. A cost study found a cluster setup that made each run 44% cheaper.
 
@@ -140,7 +140,7 @@ Helps HDB resale buyers find the buildings that best fit their budget, prioritie
 <br/>
 
 - HDB resale buyers have to weigh price, location, nearby amenities and commute time across thousands of flats.
-- Help buyers find the buildings that best fit their budget and priorities, and show why each one fits.
+- The goal is to help buyers find the buildings that best fit their budget and priorities, and show why each one fits.
 - A PostgreSQL database holds nearly one million resale records alongside MRT stations, schools, hawker centres and other amenities. MongoDB stores building profiles and resident reviews. Buyers can describe what they want in one sentence, and the AI assistant JevAI fills in the search filters for them.
 - Buyers get a ranked list of buildings with the reasons behind each score, plus price trends, nearby amenities, flats for sale and viewing bookings.
 
@@ -163,7 +163,7 @@ A complete online drinks store with an AI chatbot, store locator and discount co
 <br/>
 
 - A drinks brand needs an online store where customers can browse, buy and get help easily.
-- Build a complete shopping site with customer accounts and an admin side for managing products and orders.
+- The goal is a complete shopping site with customer accounts and an admin side for managing products and orders.
 - The site includes a product catalogue, a cart and checkout with discount coupons, an AI chatbot for customer support, a Google Maps store locator and a dark/light theme.
 - A working, accessible online store hosted on Google Cloud.
 
