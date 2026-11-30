@@ -1,8 +1,10 @@
 # Hey, I'm Mowli 👋
 
-**Applied Computing (FinTech)** undergraduate at **Singapore Institute of Technology**, headed toward the payments and web3 side of fintech.
+**Applied Computing (FinTech)** undergraduate at **Singapore Institute of Technology**, with a strong interest in payments, web3 and data-driven finance.
 
-I enjoy building data and machine learning projects that solve real problems, from spotting card fraud to helping home buyers compare flats.
+I build full-stack applications and data-driven projects that turn complex data into clear decisions, from flagging fraudulent payments to helping home buyers compare flats.
+
+💼 Previously a **Full-Stack Mobile Developer** at BevEat and an **AI/AR Developer Intern** at SICK.
 
 ## 🛠 Tech Stack
 
