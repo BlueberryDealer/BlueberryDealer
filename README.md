@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mowli02/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mowlianandan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=BlueberryDealer&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
