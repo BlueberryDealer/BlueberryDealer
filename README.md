@@ -20,8 +20,6 @@
 
 **Applied Computing (FinTech)** undergraduate at **Singapore Institute of Technology**, with a strong interest in **AI agents**, **payments** and **web3**.
 
-I build full-stack applications and data-driven projects that turn complex data into clear decisions, from flagging fraudulent payments to helping home buyers compare flats.
-
 ```yaml
 focus:      [AI Agents, Payments, Web3]
 building:   Full-stack apps · Data pipelines · ML models
