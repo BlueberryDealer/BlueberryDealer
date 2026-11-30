@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/banner.png" alt="Mowli · BlueberryDealer · Building AI agents" width="100%"/>
+  <img src="assets/banner-v2.png" alt="Mowli · BlueberryDealer · Building AI agents" width="100%"/>
 </p>
 
 <p align="center">
