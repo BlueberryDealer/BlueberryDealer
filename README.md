@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mowli&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Applied%20Computing%20(FinTech)%20%C2%B7%20Singapore%20Institute%20of%20Technology&descSize=16&descAlignY=60&animation=fadeIn" alt="Mowli" width="100%"/>
+  <img src="assets/banner.png" alt="Mowli · BlueberryDealer · Building AI agents" width="100%"/>
 </p>
 
 <p align="center">
