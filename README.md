@@ -191,16 +191,12 @@ A complete online drinks store with an AI chatbot, store locator and discount co
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BlueberryDealer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlueberryDealer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=BlueberryDealer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlueberryDealer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=hack" height="165" alt="Top languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=BlueberryDealer&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BlueberryDealer&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
 </p>
 
 ---
