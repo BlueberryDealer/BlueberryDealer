@@ -28,47 +28,6 @@ based_in:   Singapore 🇸🇬
 
 ---
 
-## 🛠️ Tech Stack
-
-<table>
-  <tr>
-    <td align="center" width="180"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,js,ts,dart,php,c,html,css&perline=9" alt="Languages"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend & Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,mysql,tensorflow&perline=9" alt="Backend and data"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git&perline=9" alt="Cloud and DevOps"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend & Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter,unity,figma&perline=9" alt="Frontend and mobile"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>ML & Big Data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost"/>
-      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
-      <img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black" alt="Hive"/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI & LLM</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API"/>
-      <img src="https://img.shields.io/badge/Prompt_Engineering-6E40C9?style=for-the-badge" alt="Prompt engineering"/>
-      <img src="https://img.shields.io/badge/TFLite_%2F_ONNX-FF6F00?style=for-the-badge&logo=onnx&logoColor=white" alt="TFLite and ONNX"/>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🚀 Featured Projects
 
 <table>
