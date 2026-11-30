@@ -57,49 +57,49 @@ I enjoy building data and machine learning projects that solve real problems, fr
 ### 🛡️ Fraud Review Platform
 *Cloud Computing module · team of 4 · private repo*
 
-- **Situation:** Fraud is rare (about 3.5% of card payments in our data), so a fraud team cannot check every transaction.
-- **Task:** I owned the fraud model, the risk scoring, the AI case helper and the evaluation.
-- **Action:** I trained an XGBoost model on real anonymised payment data and ranked transactions from highest to lowest risk, so analysts see the riskiest cases first. I also built a helper using the Claude API that writes a short case summary. The platform shows a summary only if every number in it matches the actual data.
-- **Result:** Of the 886 transactions the model flagged, 777 (87.7%) were real fraud. A basic approach caught only 24 with the same number of flags. The team deployed the platform on AWS.
+- **Situation:** Card fraud is rare (about 3.5% of payments in the data), so fraud teams cannot check every transaction.
+- **Task:** Build a platform that puts the riskiest transactions in front of analysts first and helps them decide quickly.
+- **Action:** An XGBoost model trained on real anonymised payment data scores each transaction and fills a fixed review queue with the highest-risk cases. A Claude-powered helper writes a short summary of each case, and analysts record their decisions in the app. The platform runs on AWS with secure sign-in and scales automatically under load.
+- **Result:** Of the 886 transactions flagged for review, 777 (87.7%) were real fraud, compared with 24 for a basic approach.
 
-`Python` `XGBoost` `pandas` `Claude API`
+`Python` `XGBoost` `FastAPI` `PostgreSQL` `AWS` `Claude API`
 
 ### 📉 Quant Kings: Stock Risk Watchlist
 *Big Data module · team project · private repo*
 
-- **Situation:** A risk team watching about 500 large US stocks can only review a few dozen each week.
-- **Task:** Our team built a data pipeline on AWS that processes 13 GB of stock prices and news to pick the stocks most likely to drop sharply each week.
-- **Action:** I combined every stage into one notebook that runs from raw data to final charts. I also wrote the business analysis, ran a study comparing cluster setups to lower cost, and added checks to confirm that every number in our report matches the results.
-- **Result:** The full pipeline reruns from scratch on a new cluster and passes every check. The cost study found a setup that cut the cost of each run by 44%. The model's weekly picks held almost twice as many real drops as random picks.
+- **Situation:** A risk team covering about 500 large US stocks can only review a few dozen each week.
+- **Task:** Produce a weekly watchlist of the stocks most likely to drop sharply, so review time goes where it matters most.
+- **Action:** A data pipeline on AWS processes 13 GB of stock prices, global news events and company filings. It cleans the data, builds weekly features and trains a model that ranks every stock by its risk of a sharp fall.
+- **Result:** Each week's watchlist caught almost twice as many real drops as random picks. A cost study found a cluster setup that made each run 44% cheaper.
 
-`PySpark` `Hive SQL` `AWS EMR` `Python`
+`PySpark` `Hadoop` `Hive` `AWS EMR` `Python`
 
 ### 🏠 [RoofLens SG](https://github.com/BlueberryDealer/INF2003-RoofLens-SG)
 *Database Systems module · team of 5*
 
 - **Situation:** HDB resale buyers have to weigh price, location, nearby amenities and commute time across thousands of flats.
-- **Task:** Build a platform that ranks buildings for each buyer and explains why each one scored the way it did.
-- **Action:** I designed the PostgreSQL database and built the FastAPI backend and React pages. I added MongoDB for building profiles and resident reviews. I also built JevAI, which lets buyers describe what they want in one sentence and fills in the search filters for them. Finally, I benchmarked how the database performs.
-- **Result:** The platform ranks buildings from 988,657 real resale records by budget, priorities and commute to work. It shows the reasons behind each score, along with price trends and nearby amenities.
+- **Task:** Help buyers find the buildings that best fit their budget and priorities, and show why each one fits.
+- **Action:** A PostgreSQL database holds nearly one million resale records alongside MRT stations, schools, hawker centres and other amenities. MongoDB stores building profiles and resident reviews. Buyers can describe what they want in one sentence, and the AI assistant JevAI fills in the search filters for them.
+- **Result:** Buyers get a ranked list of buildings with the reasons behind each score, plus price trends, nearby amenities, flats for sale and viewing bookings.
 
 `PostgreSQL` `MongoDB` `FastAPI` `React` `Docker`
 
 ### 🥤 [QUENCH: Drinks E-Commerce Site](https://github.com/BlueberryDealer/INF1005-Project)
 *Web Systems module · team of 6*
 
-- **Situation:** Our team built an online drinks store with a shopping cart, coupons, an AI chatbot and a store locator.
-- **Task:** I focused on making the site reliable and accessible before submission.
-- **Action:** I fixed bugs in the cart, coupon and checkout flows and worked on the AI chatbot. I also fixed the map loading and accessibility (WCAG) issues and moved the API key out of the code into a config file.
-- **Result:** We delivered a working store hosted on Google Cloud, with a chatbot, store locator and coupon system that work properly.
+- **Situation:** A drinks brand needs an online store where customers can browse, buy and get help easily.
+- **Task:** Build a complete shopping site with customer accounts and an admin side for managing products and orders.
+- **Action:** The site includes a product catalogue, a cart and checkout with discount coupons, an AI chatbot for customer support, a Google Maps store locator and a dark/light theme.
+- **Result:** A working, accessible online store hosted on Google Cloud.
 
 `PHP` `MySQL` `JavaScript` `Bootstrap`
 
 ### More Projects
 
-- [**Abstract Engine**](https://github.com/DerrickHoZX/OOP-Project): a reusable 2D game engine in Java, built by a team. I built the scene system, made the collision detection reusable, and reorganised the code into clean packages. *(Java · libGDX)*
-- [**Stock Market Trend Analysis**](https://github.com/chloelxy/P4-3): a dashboard for exploring stock prices, built by a team. I added the moving-average and daily-return features and the max-profit calculator, and wrote their tests. *(Python · Streamlit · pytest)*
-- [**MRT Route Finder**](https://github.com/BlueberryDealer/MRT-Route-Finder): a team project that finds the fastest route, fewest stops or fewest transfers between Singapore MRT stations using Dijkstra's algorithm. *(Python · Tkinter)*
-- [**Portfolio Website**](https://github.com/BlueberryDealer/portfolio-website): my personal site. *(Next.js · Tailwind)*
+- [**Abstract Engine**](https://github.com/DerrickHoZX/OOP-Project): a reusable 2D game engine in Java that handles scenes, movement, collisions and input, so new games can be built without changing the core. *(Java · libGDX)*
+- [**Stock Market Trend Analysis**](https://github.com/chloelxy/P4-3): a dashboard for exploring stock prices, moving averages, up and down streaks, and the best days to buy and sell. *(Python · Streamlit · pytest)*
+- [**MRT Route Finder**](https://github.com/BlueberryDealer/MRT-Route-Finder): finds the fastest route, fewest stops or fewest transfers between Singapore MRT stations using Dijkstra's algorithm. *(Python · Tkinter)*
+- [**Portfolio Website**](https://github.com/BlueberryDealer/portfolio-website): my personal portfolio site. *(Next.js · Tailwind)*
 
 ## 📊 GitHub Stats
 
