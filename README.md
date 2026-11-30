@@ -88,7 +88,7 @@ Ranks card payments by fraud risk so analysts review the most dangerous cases fi
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
 
 <details>
-<summary><b>View STAR breakdown</b></summary>
+<summary><b>View breakdown</b></summary>
 <br/>
 
 - **Situation:** Card fraud is rare (about 3.5% of payments in the data), so fraud teams cannot check every transaction.
@@ -111,7 +111,7 @@ A weekly watchlist of the S&P 500 stocks most likely to drop sharply, built on a
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/> <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/> <img src="https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black"/> <img src="https://img.shields.io/badge/AWS_EMR-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 
 <details>
-<summary><b>View STAR breakdown</b></summary>
+<summary><b>View breakdown</b></summary>
 <br/>
 
 - **Situation:** A risk team covering about 500 large US stocks can only review a few dozen each week.
@@ -136,7 +136,7 @@ Helps HDB resale buyers find the buildings that best fit their budget, prioritie
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 
 <details>
-<summary><b>View STAR breakdown</b></summary>
+<summary><b>View breakdown</b></summary>
 <br/>
 
 - **Situation:** HDB resale buyers have to weigh price, location, nearby amenities and commute time across thousands of flats.
@@ -159,7 +159,7 @@ A complete online drinks store with an AI chatbot, store locator and discount co
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
 
 <details>
-<summary><b>View STAR breakdown</b></summary>
+<summary><b>View breakdown</b></summary>
 <br/>
 
 - **Situation:** A drinks brand needs an online store where customers can browse, buy and get help easily.
