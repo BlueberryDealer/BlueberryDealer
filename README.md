@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/BlueberryDealer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=560&lines=Building+AI+agents+%F0%9F%A4%96;Exploring+payments+and+web3+%F0%9F%92%B3;Turning+complex+data+into+clear+decisions+%F0%9F%93%8A" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=560&lines=Building+AI+agents;Exploring+payments+and+web3;Turning+complex+data+into+clear+decisions" alt="Typing intro"/>
   </a>
 </p>
 
